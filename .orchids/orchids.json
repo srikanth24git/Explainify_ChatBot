@@ -1,0 +1,7 @@
+{
+  "projectId": "8db14149-4b6b-494f-8b61-e40c6a8eafb4",
+  "createdAt": 1765439296019,
+  "startupCommands": [
+    "npm install; npx webpack --mode development --watch"
+  ]
+}
